@@ -11,3 +11,11 @@ docker-compose exec gunicorn python manage.py loaddata data.json
 docker-compose exec postgres pg_dump -U postgres | gzip > 20190612.sql.gz
 zcat 20190612.sql.gz | docker-compose exec -T postgres psql -U postgres
 ```
+
+##### 清掉全部資料
+
+使用`docker-compose exec pgsql psql -U postgres`，輸入
+```
+drop schema public cascade;
+create schema public;
+```
