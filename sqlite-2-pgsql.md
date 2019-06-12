@@ -1,3 +1,5 @@
+https://gist.github.com/sirodoht/f598d14e9644e2d3909629a41e3522ad
+
 ```
 docker-compose exec gunicorn python manage.py dumpdata > data.json
 docker-compose up --build -d
